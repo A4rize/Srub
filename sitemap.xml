@@ -7,49 +7,97 @@
   <!-- Главная страница -->
   <url>
     <loc>https://srub-russia.ru/</loc>
-    <lastmod>2024-01-15</lastmod>
+    <lastmod>2024-02-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- О компании -->
+  <!-- Основные разделы -->
   <url>
     <loc>https://srub-russia.ru/#about</loc>
-    <lastmod>2024-01-15</lastmod>
+    <lastmod>2024-02-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
-  <!-- Услуги -->
   <url>
-    <loc>https://srub-russia.ru/#services</loc>
-    <lastmod>2024-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Проекты -->
-  <url>
-    <loc>https://srub-russia.ru/#projects</loc>
-    <lastmod>2024-01-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- FAQ -->
-  <url>
-    <loc>https://srub-russia.ru/#faq</loc>
-    <lastmod>2024-01-15</lastmod>
+    <loc>https://srub-russia.ru/#audience</loc>
+    <lastmod>2024-02-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
-  <!-- Контакты -->
   <url>
-    <loc>https://srub-russia.ru/#contacts</loc>
-    <lastmod>2024-01-15</lastmod>
+    <loc>https://srub-russia.ru/#services</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/#projects</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/#pricing</loc>
+    <lastmod>2024-02-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/#guarantees</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/#team</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/#testimonials</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/#blog</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/#faq</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/#contacts</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Дополнительные страницы -->
+  <url>
+    <loc>https://srub-russia.ru/blog.html</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/privacy-policy.html</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://srub-russia.ru/terms.html</loc>
+    <lastmod>2024-02-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 
 </urlset>
